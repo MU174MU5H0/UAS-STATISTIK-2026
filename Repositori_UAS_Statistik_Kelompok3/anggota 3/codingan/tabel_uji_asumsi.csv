@@ -1,0 +1,6 @@
+Uji;Kelompok;Statistik;p_value;Kesimpulan
+Shapiro-Wilk;For-Loop;0.8423;0.00043028340532903975;Tidak normal
+Shapiro-Wilk;List Comprehension;0.9372;0.07653491354020601;Normal
+Shapiro-Wilk;NumPy;0.8664;0.001393075102051972;Tidak normal
+Levene (pusat = mean);Ketiga kelompok;248.234;2,95E+06;Tidak homogen
+Brown-Forsythe (pusat = median);Ketiga kelompok;17.275;4,81E+08;Tidak homogen

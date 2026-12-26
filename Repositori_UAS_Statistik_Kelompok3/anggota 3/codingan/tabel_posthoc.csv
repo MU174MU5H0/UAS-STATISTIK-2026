@@ -1,0 +1,4 @@
+Pasangan;Selisih_Mean_ms;CI95_Bawah_ms;CI95_Atas_ms;MannWhitney_U;p_MannWhitney;p_TukeyHSD;Welch_t;Welch_df;p_Welch;Hemat_Waktu_persen;Speedup_x;Cohens_d;Signifikan_Uji_Utama
+List Comprehension vs For-Loop;-7.27;-11.04;-3.5;216.0;0.0005560121332505492;2,65E+11;-38.606;56.83;0.0002918408940609322;7.35;1.08;1.0;Ya
+NumPy vs For-Loop;-92.69;-95.61;-89.77;0.0;3,01E+05;2,22E+00;-649.054;29.35;2,94E-17;93.69;15.86;16.76;Ya
+NumPy vs List Comprehension;-85.42;-87.95;-82.89;0.0;3,01E+05;2,22E+00;-690.546;29.47;3,78E-18;93.19;14.69;17.83;Ya

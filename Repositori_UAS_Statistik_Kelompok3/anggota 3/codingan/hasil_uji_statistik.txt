@@ -1,0 +1,42 @@
+HASIL UJI ASUMSI, UJI HIPOTESIS, DAN UKURAN EFEK
+Taraf signifikansi (alpha)   : 0.05
+Alpha Bonferroni (3 pasang)  : 0.0167
+
+1. UJI ASUMSI
+- Shapiro-Wilk (For-Loop): statistik = 0.8423, p = 4.3028e-04 -> Tidak normal
+- Shapiro-Wilk (List Comprehension): statistik = 0.9372, p = 7.6535e-02 -> Normal
+- Shapiro-Wilk (NumPy): statistik = 0.8664, p = 1.3931e-03 -> Tidak normal
+- Levene (pusat = mean) (Ketiga kelompok): statistik = 24.8234, p = 2.9547e-09 -> Tidak homogen
+- Brown-Forsythe (pusat = median) (Ketiga kelompok): statistik = 17.275, p = 4.8111e-07 -> Tidak homogen
+
+2. UJI UTAMA TERPILIH: KRUSKAL-WALLIS (asumsi normalitas/homogenitas tidak terpenuhi)
+- H(2) = 64.6914
+- Nilai kritis chi-square = 5.9915
+- p-value = 8.9629e-15
+- Ukuran efek epsilon^2 = 0.7206
+- Rata-rata peringkat = For-Loop: 68.30; List Comprehension: 52.70; NumPy: 15.50
+- Keputusan = Tolak H0
+- Pembanding One-Way ANOVA: F(2, 87) = 2240.5690, nilai kritis F = 3.1013, p = 1.4806e-75
+
+3. UJI LANJUT (POST-HOC) DAN DAMPAK PRAKTIS
+- List Comprehension vs For-Loop
+  Selisih rata-rata = -7.27 ms (95% CI: -11.04 s.d. -3.50 ms)
+  Mann-Whitney U = 216.00, p = 5.5601e-04 (batas Bonferroni 0.0167)
+  Tukey HSD p = 2.6488e-05
+  Welch t(56.83) = -3.8606, p = 2.9184e-04
+  Hemat waktu = 7.35%, Speedup = 1.08x, Cohen's d = 1.00
+  Signifikan (uji utama) = Ya
+- NumPy vs For-Loop
+  Selisih rata-rata = -92.69 ms (95% CI: -95.61 s.d. -89.77 ms)
+  Mann-Whitney U = 0.00, p = 3.0123e-11 (batas Bonferroni 0.0167)
+  Tukey HSD p = 2.2204e-15
+  Welch t(29.35) = -64.9054, p = 2.9394e-33
+  Hemat waktu = 93.69%, Speedup = 15.86x, Cohen's d = 16.76
+  Signifikan (uji utama) = Ya
+- NumPy vs List Comprehension
+  Selisih rata-rata = -85.42 ms (95% CI: -87.95 s.d. -82.89 ms)
+  Mann-Whitney U = 0.00, p = 3.0142e-11 (batas Bonferroni 0.0167)
+  Tukey HSD p = 2.2204e-15
+  Welch t(29.47) = -69.0546, p = 3.7840e-34
+  Hemat waktu = 93.19%, Speedup = 14.69x, Cohen's d = 17.83
+  Signifikan (uji utama) = Ya

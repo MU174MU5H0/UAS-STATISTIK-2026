@@ -1,0 +1,12 @@
+Waktu Pengambilan Data : 2026-12-25 14:36:10
+Sistem Operasi         : Windows 11 (10.0.26300)
+Arsitektur             : AMD64
+Prosesor               : Intel64 Family 6 Model 154 Stepping 3, GenuineIntel
+Jumlah Core Logis      : 16
+Versi Python           : 3.13.7
+Versi NumPy            : 2.4.6
+Ukuran Vektor (N)      : 1000000
+Jumlah Pengulangan (n) : 30
+Warm-up                : 5
+Random Seed            : 42
+Operasi Vektor         : a * b + 1.5

@@ -1,0 +1,14 @@
+LAPORAN PEMERIKSAAN KUALITAS DATA
+Jumlah baris awal      : 30
+Jumlah baris duplikat  : 0
+Nilai kosong per kolom : {'For_Loop_ms': 0, 'List_Comprehension_ms': 0, 'NumPy_Vectorized_ms': 0}
+Jumlah baris bersih    : 30
+Baris dihapus          : 0
+
+DETAIL OUTLIER (ATURAN 1,5 x IQR)
+For-Loop: batas bawah = 77.51 ms, batas atas = 118.74 ms, jumlah outlier = 1
+  Daftar outlier: Run 29 (124.91 ms)
+List Comprehension: batas bawah = 71.30 ms, batas atas = 111.32 ms, jumlah outlier = 0
+  Daftar outlier: tidak ada
+NumPy: batas bawah = 4.54 ms, batas atas = 7.83 ms, jumlah outlier = 0
+  Daftar outlier: tidak ada
